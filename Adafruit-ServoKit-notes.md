@@ -1,16 +1,26 @@
+## Reference Links
+
 https://github.com/adafruit/Adafruit_CircuitPython_ServoKit
 https://www.adafruit.com/product/815
 
-input:
+## About
+
+this is the library for the adafruit servo driver board connected to the pi for setting the pwm outputs
+
+## input
+
+cheat sheet for valid input values for the function call
 
 - 0
 - 90 degree middle
 - 180
 
-Channels:
+## output channel mapping
+
+whats plugged into where
 
 1. stearing
-2. throttle (0-90: forward) (90-180: revrese) (check direction)
+2. throttle (0-90: forward) (90-180: reverse) (check direction)
 3.
 4.
 5.
