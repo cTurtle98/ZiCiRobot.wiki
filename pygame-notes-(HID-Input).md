@@ -2,11 +2,11 @@
 
 https://www.pygame.org/docs/ref/joystick.html
 
-# DEPRECIATED REASON
+## nogui
 
-PROBLEM: raspberry pi pygame sees the dualshock 4 and all of its inputs but is not getting values from the buttons
+have to do no gui mode on pygame for it to work on raspberry pi
 
-switching to different HID library
+https://www.pygame.org/wiki/HeadlessNoWindowsNeeded
 
 ## pygame joystick library notes
 
