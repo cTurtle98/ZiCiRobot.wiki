@@ -1,4 +1,8 @@
-# Links
+# DEPRECIATED
+
+I have chosen not to use this library anymore because its built to be a gui library and im running a headless system so it really isn't the proper choice.
+
+Links
 
 https://www.pygame.org/docs/ref/joystick.html
 
