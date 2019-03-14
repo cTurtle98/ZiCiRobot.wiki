@@ -1,3 +1,5 @@
+this is the library being used for reading input from my dualshock 4
+
 ## Links
 
 https://inputs.readthedocs.io/en/latest/
