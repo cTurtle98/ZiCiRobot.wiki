@@ -19,8 +19,9 @@ cheat sheet for valid input values for the function call
 
 whats plugged into where
 
-1. stearing
-2. throttle (0-90: forward) (90-180: reverse) (check direction)
+0. stearing
+1. throttle (0-90: forward) (90-180: reverse) (check direction)
+2. 
 3.
 4.
 5.
@@ -34,4 +35,3 @@ whats plugged into where
 13.
 14.
 15.
-16.
