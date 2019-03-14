@@ -32,7 +32,7 @@ BTN_START = OPTIONS
 
 BTN_MODE = playstation button
 
----
+--
 
 BTN_THUMBL = left stick button
 
@@ -40,7 +40,7 @@ ABS_X = Left Stick X
 
 ABS_Y = left stick Y
 
----
+--
 
 BTN_THUMBR = right stick button
 
@@ -48,7 +48,7 @@ ABS_RX = right stick X
 
 ABS_RY = right stick Y
 
----
+--
 
 BTN_TL = L1
 
@@ -56,7 +56,7 @@ BTN_TL2 = L2
 
 ABS_Z = L2 axis
 
----
+--
 
 BTN_TR = R1
 
@@ -64,7 +64,7 @@ BTN_TR2 = R2
 
 ABS_RZ = R2 axis
 
----
+--
 
 ABS_HAT0X = hat right 1
 
@@ -74,7 +74,7 @@ ABS_HAT0X = hat left -1
 
 ABS_HAT0Y = hat up -1
 
----
+--
 
 BTN_EAST = circle
 
@@ -84,7 +84,7 @@ BTN_WEST = square
 
 BTN_NORTH = triangle
 
----
+--
 
 #### state.inputs.get_gamepad() INPUT VALUE
 
