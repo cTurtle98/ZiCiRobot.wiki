@@ -24,7 +24,7 @@ Absolute = change in axis values
 
 the code is the name of the value that changed
 
----
+-
 
 BTN_SELECT = SHARE
 
