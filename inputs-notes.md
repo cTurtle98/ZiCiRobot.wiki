@@ -32,12 +32,12 @@ ABS_RZ - Right Trigger axis
 
 the state is the value of the input that changed
 
-###### ev_type Key
+##### ev_type Key
 
 0 = not pressed
 
 1 = pressed
 
-###### ev_type Absolute
+##### ev_type Absolute
 
 0 to 255 range for axis
