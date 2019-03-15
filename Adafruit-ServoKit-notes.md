@@ -31,7 +31,7 @@ whats plugged into where
 9.
 10.
 11.
-12.
-13.
-14.
-15.
+12. arm rotation
+13. arm out in
+14. arm claw
+15. arm up down
